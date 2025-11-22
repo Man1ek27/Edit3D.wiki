@@ -1,1 +1,1 @@
-Welcome to the Edit3D wiki!
+https://miro.com/app/board/uXjVJm7sG9M=/?share_link_id=97738110636
